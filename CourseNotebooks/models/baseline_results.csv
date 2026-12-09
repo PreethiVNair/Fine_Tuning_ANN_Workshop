@@ -1,0 +1,2 @@
+Model,Epochs,Training Accuracy,Validation Accuracy,Best Validation Accuracy,Test Accuracy,Test Loss
+VGG16 Baseline,20,1.0,0.9789999723434448,0.9789999723434448,0.972000002861023,5.746781349182129
