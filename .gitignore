@@ -30,3 +30,7 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# ResNet50 trained model files
+CourseNotebooks/resnet50_feature_extraction.keras
+CourseNotebooks/resnet50_finetuned.keras
